@@ -1,0 +1,42 @@
+REGRESSAO NUMERICA - MONOLITICO VS MODULAR
+Timestamp: 14-Abr-2026 12:15:47
+Projeto: C:\Users\heitor.matos\Downloads\centralizer_shatskyi2019_scilab_project
+Baseline congelado: C:\Users\heitor.matos\Downloads\centralizer_shatskyi2019_scilab_project\scripts\regression\centralizer_monolithic_frozen.sce
+Modulos atuais:
+  - C:\Users\heitor.matos\Downloads\centralizer_shatskyi2019_scilab_project\src\centralizer_config.sci
+  - C:\Users\heitor.matos\Downloads\centralizer_shatskyi2019_scilab_project\src\core_utils.sci
+  - C:\Users\heitor.matos\Downloads\centralizer_shatskyi2019_scilab_project\src\core_kinematics.sci
+  - C:\Users\heitor.matos\Downloads\centralizer_shatskyi2019_scilab_project\src\core_mechanics.sci
+  - C:\Users\heitor.matos\Downloads\centralizer_shatskyi2019_scilab_project\src\validation.sci
+  - C:\Users\heitor.matos\Downloads\centralizer_shatskyi2019_scilab_project\src\reporting_plotting.sci
+Campos verificados por esquema:
+  - Caso principal: C, P, Delta, sigma_max, x_max, max|theta|, max|w|, max|u|
+  - Caso de validacao: status global de comparar_com_paper, RMSE medio e MaxErr
+Criterios de equivalencia:
+  - status global da validacao: igualdade estrita
+  - C, P, Delta, sigma_max, x_max, max|theta|, max|w|, max|u|:
+    |delta| <= 1d-12 * max(1, |baseline|, |modular|)
+  - RMSE medio e MaxErr:
+    |delta| <= max(1d-14, 1d-12 * max(1, |baseline|, |modular|))
+Resultados por esquema:
+  - Esq 1 (Articulado Movel): PASS  |  maior diff=0.0000000000000000e+00 em C
+  - Esq 2 (Articulado Fixo): PASS  |  maior diff=0.0000000000000000e+00 em C
+  - Esq 3 (Fundido Movel): PASS  |  maior diff=0.0000000000000000e+00 em C
+  - Esq 4 (Fundido Fixo): PASS  |  maior diff=0.0000000000000000e+00 em C
+  - Esq 5 (Soldado Movel): PASS  |  maior diff=0.0000000000000000e+00 em C
+  - Esq 6 (Soldado Fixo): PASS  |  maior diff=0.0000000000000000e+00 em C
+Maior diferenca numerica por campo:
+  - C            diff_max=0.0000000000000000e+00  esq=1  tol=5.9733333333333352e-08
+  - P            diff_max=0.0000000000000000e+00  esq=1  tol=2.9866666666666672e-10
+  - Delta        diff_max=0.0000000000000000e+00  esq=1  tol=9.9999999999999998e-13
+  - sigma_max    diff_max=0.0000000000000000e+00  esq=1  tol=2.8024888888888901e-04
+  - x_max        diff_max=0.0000000000000000e+00  esq=1  tol=9.9999999999999998e-13
+  - max|theta|   diff_max=0.0000000000000000e+00  esq=1  tol=9.9999999999999998e-13
+  - max|w|       diff_max=0.0000000000000000e+00  esq=1  tol=9.9999999999999998e-13
+  - max|u|       diff_max=0.0000000000000000e+00  esq=1  tol=9.9999999999999998e-13
+  - RMSE medio   diff_max=0.0000000000000000e+00  esq=1  tol=9.9999999999999998e-13
+  - MaxErr       diff_max=0.0000000000000000e+00  esq=1  tol=9.9999999999999998e-13
+Maior diferenca global: campo=C  esq=1  diff=0.0000000000000000e+00  tol=5.9733333333333352e-08
+Resultado final: PASS
+Relatorio salvo em: C:\Users\heitor.matos\Downloads\centralizer_shatskyi2019_scilab_project\outputs\regression_report.txt
+Resumo CSV salvo em: C:\Users\heitor.matos\Downloads\centralizer_shatskyi2019_scilab_project\outputs\regression_summary.csv
